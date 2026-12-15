@@ -1,6 +1,6 @@
 # Do Foundation Models Converge to the Same Representation of Fetal Ultrasound?
 
-[![Paper](https://img.shields.io/badge/Paper-in%20preparation-orange.svg)](#citation)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.19954-b31b1b.svg)](https://arxiv.org/abs/2612.19954)
 [![Data](https://img.shields.io/badge/Data-Google%20Drive-4285F4.svg?logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/10rlYivDffy8hC6PjB4Dyc47ncRaFjWps?usp=sharing)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://github.com/TiagoCortinhal/representation-before-proliferation/blob/main/LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
@@ -92,6 +92,21 @@ metrics.register(CosineCKAMetric())
 - `src/representation_analysis/cohorts/`, `encoders/`, `inputs/`: Dataset loaders, encoder definitions, and embedding cache utilities.
 - `src/representation_analysis/biometrics/geometry/`: Multidimensional scaling and cross-cohort manifold plots.
 - `scripts/`: CLI entry points for paper summaries, manifold figures, and new-model placement.
+
+## Citation
+
+If you use this code or the released embeddings, please cite:
+
+```bibtex
+@misc{cortinhal2026converge,
+  title         = {Do Foundation Models Converge to the Same Representation of Fetal Ultrasound?},
+  author        = {Cortinhal, Tiago and D{\'i}az-Parga, C{\'e}sar and Nu{\~n}ez-Garcia, Marta and Bernardino, Gabriel},
+  year          = {2026},
+  eprint        = {2612.19954},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2612.19954}
+}
+```
 
 ## License
 

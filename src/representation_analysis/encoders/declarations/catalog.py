@@ -165,7 +165,7 @@ ENCODERS: tuple[Encoder, ...] = (
         backbone="local/cswin",
         architecture="ViT",
         objective="segmentation",
-        domain="biomedical",
+        domain="ultrasound",
     ),
     Encoder(
         "SAM",

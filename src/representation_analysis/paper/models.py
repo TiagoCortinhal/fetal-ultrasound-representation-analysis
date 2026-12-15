@@ -50,7 +50,7 @@ MODELS: tuple[ModelSpec, ...] = (
     ModelSpec("MedSAM", "ViT-B", "segmentation", "biomedical", 256, "SAM ViT-B"),
     ModelSpec("USFM", "ViT-B", "masked-image", "ultrasound", 768, "not stated"),
     ModelSpec("UltraSAM", "ViT-B", "segmentation", "ultrasound", 256, "SAM ViT-B"),
-    ModelSpec("MOFO", "CSWin", "segmentation", "biomedical", 512, "ImageNet CSWin"),
+    ModelSpec("MOFO", "CSWin", "segmentation", "ultrasound", 512, "ImageNet CSWin"),
     ModelSpec("SD-DIFT", "U-Net", "denoising", "natural", 1280, "Stable Diffusion 2.1", has_random_init=False),
     ModelSpec("PanEcho", "ConvNeXt-T", "multi-task-supervised", "ultrasound", 768, "ImageNet ConvNeXt-T"),
     ModelSpec("SonoCLIP", "ViT-L/14", "language-image", "fetal-ultrasound", 1024, "CLIP ViT-L/14, 336 px"),
